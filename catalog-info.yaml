@@ -5,8 +5,6 @@ metadata:
   annotations:
     github.com/project-slug: nesscis/my-demo-app
     github.com/user: 'nesscis'
-
-Note: The <your-repository-name-here> will be
 spec:
   type: service
   owner: user:default/guest
