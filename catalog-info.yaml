@@ -3,7 +3,7 @@ kind: Component
 metadata:
   name: "backstage-kk"
   annotations:
-    github.com/project-slug: nesscis/my-demo-app
+    github.com/project-slug: nesscis/backstage
     github.com/user: 'nesscis'
 spec:
   type: service
